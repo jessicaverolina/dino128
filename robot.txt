@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jessicaverolina.github.io/dino128/sitemap.xml
